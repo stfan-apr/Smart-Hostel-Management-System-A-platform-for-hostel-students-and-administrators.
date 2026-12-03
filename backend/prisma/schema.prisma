@@ -1,0 +1,66 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int          @id @default(autoincrement())
+  name         String
+  email        String       @unique
+  passwordHash String
+  role         String       @default("STUDENT")
+  queueEntries QueueEntry[]
+  bookings     Booking[]
+  complaints   Complaint[]
+}
+
+model QueueEntry {
+  id        Int      @id @default(autoincrement())
+  machine   String
+  status    String   @default("WAITING")
+  createdAt DateTime @default(now())
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model Booking {
+  id        Int      @id @default(autoincrement())
+  facility  String
+  startAt   DateTime
+  endAt     DateTime
+  status    String   @default("CONFIRMED")
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model Complaint {
+  id        Int      @id @default(autoincrement())
+  title     String
+  detail    String
+  status    String   @default("OPEN")
+  priority  String   @default("NORMAL")
+  createdAt DateTime @default(now())
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model Notice {
+  id        Int      @id @default(autoincrement())
+  title     String
+  body      String
+  audience  String   @default("ALL")
+  createdAt DateTime @default(now())
+}
+
+model Record {
+  id        Int      @id @default(autoincrement())
+  module    String
+  title     String
+  detail    String
+  status    String   @default("NEW")
+  createdAt DateTime @default(now())
+}

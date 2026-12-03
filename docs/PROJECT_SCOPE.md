@@ -1,0 +1,2 @@
+# Scope and known limitations
+This is a course-project MVP foundation, not a production deployment. React demo list changes are browser-session state and are not yet synchronized with the API. API persistence is implemented for accounts, queues, bookings, complaints, notices and generic module records. Complete owner-level authorization, database transactions/constraints, staff workflow, audit logs, real notifications, file uploads, moderation and production security hardening before real-world use. Use fictional data only.
