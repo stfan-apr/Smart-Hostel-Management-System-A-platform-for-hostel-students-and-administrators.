@@ -1,3 +1,4 @@
+
 # StaySphere
 A GitHub-ready course-project MVP for smart hostel management.
 
@@ -57,3 +58,7 @@ OOP: `backend/src/services/QueueService.ts`; functional: `backend/src/domain/cal
 
 ## Limitations
 This is an educational MVP, not a production-ready hostel service. Add full owner-level authorization, transaction-safe booking/queue constraints, audit logs, notifications, secure production session management, backups, file storage, privacy review and comprehensive integration tests before real use. Use fictional data only.
+
+# Smart-Hostel-Management-System-A-platform-for-hostel-students-and-administrators.
+StaySphere is a Smart Hostel Management System designed to simplify hostel life by providing a centralized platform for students and hostel administrators. It includes features such as washing machine slot booking, queue management, student services, and hostel administration tools to improve convenience, organization, and resource management.
+
