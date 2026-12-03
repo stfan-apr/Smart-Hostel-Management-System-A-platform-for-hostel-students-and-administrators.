@@ -1,0 +1,2 @@
+# Smart-Hostel-Management-System-A-platform-for-hostel-students-and-administrators.
+StaySphere is a Smart Hostel Management System designed to simplify hostel life by providing a centralized platform for students and hostel administrators. It includes features such as washing machine slot booking, queue management, student services, and hostel administration tools to improve convenience, organization, and resource management.
